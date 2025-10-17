@@ -1,0 +1,26 @@
+leaders:
+  - name: Rafael Monterroza
+    email: rafael.monterroza@owasp.org
+    github: rafaelenrike
+  - name: Carlos Arenas
+    email: carlos.arenas@owasp.org
+  - name: Brandon Perez
+    email: brandon.perez@owasp.org
+location:
+  country: Colombia
+  country_code: CO
+  region: Bolívar
+  city: Cartagena
+  latitude: 10.4265566
+  longitude: -75.5441671
+meetup_group: OWASP-Cartagena-Chapter
+name: OWASP Cartagena
+repositories:
+  - name: www-chapter-cartagena
+    url: https://github.com/OWASP/www-chapter-cartagena
+    description: OWASP Foundation Web Repository
+tags:
+  - cartagena-tag
+  - meetings-tag
+  - custom-tag-1
+website: https://owasp.org/www-chapter-cartagena
